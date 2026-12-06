@@ -1,0 +1,11 @@
+{
+  "[python]": {
+    "editor.codeActionsOnSave": {
+      "source.fixAll.ruff": "always",
+      "source.organizeImports.ruff": "always"
+    }
+  },
+  "qt-qml.qmlls.customExePath": "${workspaceFolder}/.venv/bin/pyside6-qmlls",
+  // ! TODO привязка к платформе, но нужно для обработки Kirigami
+  "qt-qml.qmlls.additionalImportPaths": ["/usr/lib/x86_64-linux-gnu/qt6/qml"]
+}
